@@ -1,4 +1,4 @@
-const totalSlides = 16;
+const totalSlides = 15;
 let current = 1;
 const dotsContainer = document.getElementById("progressDots");
 for (let i = 1; i <= totalSlides; i++) {
